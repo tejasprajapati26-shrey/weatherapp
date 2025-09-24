@@ -61,7 +61,7 @@ fun HomeScreen(mContext: Context, viewModel: HomeViewModel) {
     Box (modifier = Modifier.fillMaxWidth().statusBarsPadding().padding(2.dp)){
         /*Main View*/
         Column(modifier = Modifier.fillMaxWidth().fillMaxHeight().padding(20.dp)) {
-            Text("3 Day Broadcast Detail", modifier = Modifier.fillMaxWidth().padding(10.dp), fontSize = 24.sp,
+            Text("3 Day Weather Detail", modifier = Modifier.fillMaxWidth().padding(10.dp), fontSize = 24.sp,
                 textAlign = TextAlign.Center)
             /*Top Search View*/
             Row (modifier = Modifier.fillMaxWidth().height(80.dp).padding(10.dp), verticalAlignment = Alignment.CenterVertically){
