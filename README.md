@@ -9,14 +9,8 @@ Features
   - Clean MVVM architecture for maintainability
 
 Online Video :
-
-
-https://github.com/user-attachments/assets/29e89367-0baf-44a3-ae82-15dde44b902d
-
-
+https://github.com/user-attachments/assets/60b7fd6d-4abe-4a03-90d7-f092fef2dccf
 
 Offline Video :
-
-
-https://github.com/user-attachments/assets/348ac81f-b80b-4f00-8f73-7b25c40af4d1
+https://github.com/user-attachments/assets/2838ac52-65fe-450b-823c-a6ee3d4a87d8
 
